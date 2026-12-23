@@ -1,0 +1,24 @@
+# Сборка и кэш
+/build/
+/.gradle/
+/local.properties
+*.apk
+*.ap_
+*.dex
+*.class
+*.iml
+.idea/
+*.hprof
+
+# Ключи и секреты
+*.jks
+*.keystore
+*.key
+secrets/
+.env
+.env.*
+
+# Служебное
+*.log
+.DS_Store
+captures/
