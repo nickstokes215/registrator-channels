@@ -2,7 +2,7 @@
 
 **Диагностика и предварительная настройка каналов уведомлений** для Android в среде LSPosed.
 
-> **Скачать:** [релизы на GitHub](https://github.com/nickstokes215/registrator-channels/releases) · файл `registrator-channels_1.00.apk`  
+> **Скачать:** [релизы на GitHub](https://github.com/nickstokes215/registrator-channels/releases) · файл `registrator-channels_1.00.1.apk`  
 > **Репозиторий:** [github.com/nickstokes215/registrator-channels](https://github.com/nickstokes215/registrator-channels)
 
 Модуль показывает, какие каналы уведомлений у приложения вообще могут существовать, позволяет создать их заранее и задать звук, важность и прочие параметры — ещё до того, как приложение само когда-нибудь пришлёт пуш. Тестовое уведомление из модуля лишь проверяет, что канал есть в системе. Рассылку самого приложения модуль не включает и не подменяет.
@@ -95,7 +95,7 @@
 4. Перезапустить цель после изменения scope.
 5. В модуле: выбрать приложение → при необходимости «Сканировать APK» → отметить id → «Зарегистрировать» → сверить список в системных настройках уведомлений цели.
 
-Имя файла релиза: `registrator-channels_<номер>.apk` (например `registrator-channels_1.00.apk`).
+Имя файла релиза: `registrator-channels_<номер>.apk` (например `registrator-channels_1.00.1.apk`).
 
 ---
 
